@@ -1,0 +1,270 @@
+/* ---------------- ABOUT PAGE (PUBLISHING HOUSE THEME) ---------------- */
+.about-page {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+
+  padding: 30px 3% 30px 3%;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+
+  background-image: none;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+
+  opacity: 1;
+}
+
+/* HARD KILL ANY GHOST LAYER */
+.about-page::before,
+.about-page::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* Container */
+.about-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 900px;
+  gap: 1.5rem;
+  background: transparent;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+
+/* ========= BIG TECHDARSHI HERO TEXT ========= */
+.about-hero-text {
+  margin-bottom: 20px;
+}
+
+.about-hero-text h1 {
+  font-size: 4rem;
+  font-weight: 900;
+  color: #8c1616;;
+  letter-spacing: 3px;
+  line-height: 1;
+  text-transform: uppercase;
+  border-bottom: 3px solid #b8860b;
+  padding-bottom: 8px;
+  margin: 0 auto;
+  font-family: "Playfair Display", serif;
+}
+
+.about-hero-text h2 {
+  font-size: 1.25rem;
+  font-weight: 400;
+  margin-top: 10px;
+  color: #ffffff;
+  max-width: 650px;
+  line-height: 1.5;
+  font-family: "Georgia", serif;
+  margin: 10px auto 0 auto;
+}
+
+/* SUBTLE LETTER ANIMATION */
+.letter {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeInUp 0.6s forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------------- SMALL BANNERS ---------------- */
+.small-banners {
+  display: flex;
+  gap: 12px;
+  margin: 20px auto;
+  justify-content: center;
+}
+
+.small-banners .banner {
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #fff;
+  /* background-color: #d8b4a0; */
+  cursor: pointer;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  font-family: "Georgia", serif;
+}
+
+.small-banners .banner:hover {
+  /* background-color: #c79b87; */
+  transform: translateY(-2px);
+}
+
+/* Paragraph Text */
+/* Paragraph Text – BRIGHT & READABLE */
+.about-text-container {
+  line-height: 1.8;
+  font-size: 1.15rem;
+
+  /* brighter, elegant ink-like tone */
+  color: #2a1b3d; 
+
+  max-width: 780px;
+  font-family: "Georgia", serif;
+  margin: 20px auto 0 auto;
+  padding: 0 10px;
+  text-align: center;
+}
+
+/* Left aligned section text */
+.left-aligned-text p {
+  color: #ffffff; /* bright charcoal */
+  font-size: 1.05rem;
+  line-height: 1.75;
+  margin-bottom: 16px;
+}
+
+/* Lists */
+
+
+/* CTA BUTTONS */
+.about-cta {
+  margin-top: 15px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.about-cta button {
+  padding: 12px 28px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  font-family: "Georgia", serif;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* SUBMIT MANUSCRIPT BUTTON */
+.submit-manuscript {
+  background: #0b2545;
+  color: #fff;
+  border: 2px solid #0b2545;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  transition: 0.3s ease;
+}
+
+.submit-manuscript:hover {
+  background: #133b70;
+  transform: translateY(-2px);
+}
+
+/* ========== MODAL ========== */
+.manuscript-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.manuscript-modal {
+  background: #fffdf6;
+  padding: 30px;
+  width: 420px;
+  border-radius: 12px;
+  border: 1px solid #eee2cc;
+  font-family: "Georgia", serif;
+}
+
+.manuscript-modal h2 {
+  color: #2b2b2b;
+  font-family: "Playfair Display", serif;
+  border-bottom: 2px solid #b8860b;
+  padding-bottom: 8px;
+}
+
+/* Modal Inputs */
+.manuscript-modal input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d8c8a8;
+  outline: none;
+  background: #fffef9;
+}
+
+/* Modal Buttons */
+.modal-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.modal-submit {
+  flex: 1;
+  background: #0b2545;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+}
+
+.modal-close {
+  flex: 1;
+  background: #800000;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+}
+
+/* ========== MOBILE RESPONSIVE ========== */
+@media (max-width: 768px) {
+  .about-page {
+    padding: 20px 4%;
+  }
+
+  .about-hero-text h1 {
+    font-size: 2.3rem;
+  }
+
+  .about-hero-text h2 {
+    font-size: 1rem;
+  }
+
+  .about-text-container {
+    font-size: 0.9rem;
+    margin-top: 10px;
+  }
+
+  .about-cta {
+    margin-top: 12px;
+  }
+
+  .small-banners {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
+
+.about-page .about-description {
+  font-size: 20px;
+  line-height: 1.7;
+}
